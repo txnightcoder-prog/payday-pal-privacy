@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PayDay Pal AI – Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 -apple-system, "Segoe UI", system-ui, sans-serif; color: #1f2328; max-width: 720px; margin: 0 auto; padding: 24px 18px 48px; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; border-top: 1px solid #e5e7eb; padding-top: 18px; }
+  .muted { color: #57606a; font-size: 14px; }
+  .box { background: #f7f8fa; border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px 16px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>PayDay Pal AI – Privacy Policy</h1>
+<p class="muted">Last updated: December 10, 2026</p>
+
+<div class="box">
+  <strong>In short:</strong> your financial information stays on your device. The app has no account, no developer server, no ads and no analytics. It contacts an outside service only when you ask it to: your bank feed (SimpleFIN) and, if you turn it on, the AI provider you choose.
+</div>
+
+<h2>1. Who this applies to</h2>
+<p>This policy covers the PayDay Pal AI app for iPhone and iPad ("the app"). The app is a personal budgeting tool: it shows your balance, bills, paychecks and a forecast of your next weeks.</p>
+
+<h2>2. What the app stores, and where</h2>
+<p>Everything you enter or import is stored <strong>on your device only</strong>:</p>
+<ul>
+  <li>balances, paychecks, bills, credit cards and transactions</li>
+  <li>files you import (CSV exports from your bank) after they are read</li>
+  <li>your settings, such as your household name</li>
+</ul>
+<p>Two sensitive items, your <strong>AI API key</strong> and your <strong>bank-feed link</strong> (which contains credentials), are kept in the iOS Keychain rather than in ordinary app storage.</p>
+<p>We (the developer) cannot see any of this. It is never uploaded to us, because the app has no server of ours to upload to.</p>
+
+<h2>3. When information leaves your device</h2>
+<p>Only in these two cases, and only after you set them up:</p>
+
+<p><strong>a) Bank feed (optional) – SimpleFIN.</strong> If you paste a SimpleFIN setup token, the app contacts SimpleFIN Bridge (bridge.simplefin.org), a third-party service you sign up for yourself, to receive your account balances and transactions. SimpleFIN's own terms and privacy policy apply to that service. If you never connect it, the app makes no such requests.</p>
+
+<p><strong>b) AI assistant (optional, off by default) – a provider you choose.</strong> If you turn on the assistant and enter your own API key, then each time you ask a question the app sends the question and a summary of your finances (balances, bills, income schedule, recent activity) to the provider you selected: OpenAI, Anthropic, Google (Gemini), Groq, or a custom address you enter. Your key is used for these requests and goes only to that provider.</p>
+<ul>
+  <li>By default the app replaces bill, income and merchant names with generic labels (for example "Payee 3") before sending, and puts the real names back in the answer on your screen. You can switch this off, and you can preview exactly what will be sent before sending.</li>
+  <li>Each provider handles what it receives under its own terms and privacy policy. Please read the policy of the provider you choose.</li>
+  <li>If you leave the assistant off, or choose the offline option, nothing is sent.</li>
+</ul>
+
+<h2>4. What we do not do</h2>
+<ul>
+  <li>No account, sign-in or registration.</li>
+  <li>No advertising, and no advertising identifiers.</li>
+  <li>No analytics, crash reporting or tracking of any kind.</li>
+  <li>No selling or sharing of your information. We never receive it.</li>
+</ul>
+
+<h2>5. Backups and exports</h2>
+<p>If you save a backup file, it contains your budget data, so keep it somewhere private. Backup files and the app's automatic snapshots do <strong>not</strong> include your AI API key or your bank-feed link.</p>
+
+<h2>6. Deleting your data</h2>
+<ul>
+  <li><strong>Inside the app:</strong> Settings has options to clear transactions, bills, or all data. Clearing all data also removes your AI key and bank-feed link from the Keychain.</li>
+  <li><strong>Removing the app:</strong> deleting the app removes its stored data. iOS can keep Keychain items after an app is deleted, so use "clear all data" in Settings first if you want everything gone.</li>
+  <li><strong>Bank feed:</strong> to stop SimpleFIN access, remove the app's access token in your SimpleFIN account.</li>
+  <li><strong>AI provider:</strong> delete or rotate your API key in the provider's console. Requests already sent are governed by that provider's retention policy.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>The app is a household budgeting tool for adults and is not directed at children under 13. We do not knowingly collect information from anyone, because we collect nothing.</p>
+
+<h2>8. Security</h2>
+<p>Data on your device is protected by iOS, including your device passcode. Secrets are held in the Keychain. No method of storage is perfectly secure, so we recommend a device passcode and keeping your device up to date.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If the app changes in a way that affects privacy, for example by adding a new outside service, this policy will be updated and the "last updated" date above will change.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy or the app's privacy practices: <a href="mailto:txnightcoder@gmail.com">txnightcoder@gmail.com</a></p>
+
+</body>
+</html>
